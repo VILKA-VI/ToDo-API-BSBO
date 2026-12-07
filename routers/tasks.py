@@ -7,7 +7,6 @@ from fastapi.params import Query
 from fastapi.openapi.models import Response
 from starlette import status
 
-from database import tasks_db
 from schemas import TaskBase, TaskCreate, TaskUpdate, TaskResponse
 
 router = APIRouter(

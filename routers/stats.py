@@ -1,6 +1,5 @@
 from fastapi import APIRouter
 
-from database import tasks_db
 
 router = APIRouter(
     prefix="/stats",
